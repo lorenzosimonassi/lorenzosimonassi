@@ -16,11 +16,11 @@ Desenvolvo aplicações web e mobile de ponta a ponta, do levantamento de requis
 
 | Área | Stack |
 | :-- | :-- |
-| **Front-end** | <img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxtjs,ts,js,tailwind" alt="React, Next.js, Vue.js, Nuxt.js, TypeScript, JavaScript, Tailwind CSS" height="40" /> |
-| **Back-end** | <img src="https://skillicons.dev/icons?i=nodejs,express,prisma" alt="Node.js, Express.js, Prisma ORM" height="40" /> |
-| **Banco de dados** | <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" height="40" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server" height="40" /> |
-| **Mobile** | <img src="https://skillicons.dev/icons?i=flutter,dart" alt="Flutter, Dart" height="40" /> |
-| **Ferramentas** | <img src="https://skillicons.dev/icons?i=git,github,docker" alt="Git, GitHub, Docker" height="40" /> |
+| **Front-end** | <img src="https://skillicons.dev/icons?i=react" alt="React" title="React" height="40" /> <img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" title="Next.js" height="40" /> <img src="https://skillicons.dev/icons?i=vue" alt="Vue.js" title="Vue.js" height="40" /> <img src="https://skillicons.dev/icons?i=nuxtjs" alt="Nuxt.js" title="Nuxt.js" height="40" /> <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" title="TypeScript" height="40" /> <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript" height="40" /> <img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" title="Tailwind CSS" height="40" /><br><sub>React · Next.js · Vue.js · Nuxt.js · TypeScript · JavaScript · Tailwind CSS</sub> |
+| **Back-end** | <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" title="Node.js" height="40" /> <img src="https://skillicons.dev/icons?i=express" alt="Express.js" title="Express.js" height="40" /> <img src="https://skillicons.dev/icons?i=prisma" alt="Prisma ORM" title="Prisma ORM" height="40" /><br><sub>Node.js · Express.js · Prisma ORM</sub> |
+| **Banco de dados** | <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" title="PostgreSQL" height="40" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server" title="SQL Server" height="40" /><br><sub>PostgreSQL · SQL Server</sub> |
+| **Mobile** | <img src="https://skillicons.dev/icons?i=flutter" alt="Flutter" title="Flutter" height="40" /> <img src="https://skillicons.dev/icons?i=dart" alt="Dart" title="Dart" height="40" /><br><sub>Flutter · Dart</sub> |
+| **Ferramentas** | <img src="https://skillicons.dev/icons?i=git" alt="Git" title="Git" height="40" /> <img src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub" height="40" /> <img src="https://skillicons.dev/icons?i=docker" alt="Docker" title="Docker" height="40" /><br><sub>Git · GitHub · Docker</sub> |
 
 ## Experiência
 
