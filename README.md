@@ -4,7 +4,7 @@
 
 **Desenvolvedor Full Stack** · Bacharel em Ciência da Computação (UVV)
 
-[![Portfólio](https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://lorenzodevpearl.vercel.app)
+[![Portfólio](https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://lorenzodev-pearl.vercel.app) 
 [![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lorenzosimonassimoura@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lorenzosimonassi)
 
