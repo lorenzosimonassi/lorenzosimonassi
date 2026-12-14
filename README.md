@@ -1,96 +1,48 @@
-# Olá, eu sou Lorenzo Simonassi! 👋
+<div align="center">
 
-### Desenvolvedor Full Stack | Ciência da Computação — UVV
+# Lorenzo Simonassi
 
-Desenvolvedor Full Stack com experiência prática no desenvolvimento e manutenção de aplicações web institucionais.
+**Desenvolvedor Full Stack** · Bacharel em Ciência da Computação (UVV)
 
-Atualmente, atuo na DTI da Universidade Vila Velha (UVV), participando de todo o ciclo de desenvolvimento de software, desde o levantamento de requisitos até a implementação, testes e entrega em produção.
+[![Portfólio](https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://lorenzodevpearl.vercel.app)
+[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lorenzosimonassimoura@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lorenzosimonassi)
 
-Tenho interesse em arquitetura de software, desenvolvimento de soluções escaláveis, boas práticas de programação e criação de experiências intuitivas para os usuários.
+</div>
 
----
+Desenvolvo aplicações web e mobile de ponta a ponta, do levantamento de requisitos à entrega em produção. Tenho interesse em arquitetura de software, soluções escaláveis, boas práticas de código e experiências intuitivas para o usuário.
 
-### 💼 Experiência profissional
+## Tecnologias
 
-**Desenvolvedor Full Stack — DTI | Universidade Vila Velha (UVV)**
+| Área | Stack |
+| :-- | :-- |
+| **Front-end** | <img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxtjs,ts,js,tailwind" alt="React, Next.js, Vue.js, Nuxt.js, TypeScript, JavaScript, Tailwind CSS" height="40" /> |
+| **Back-end** | <img src="https://skillicons.dev/icons?i=nodejs,express,prisma" alt="Node.js, Express.js, Prisma ORM" height="40" /> |
+| **Banco de dados** | <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" height="40" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server" height="40" /> |
+| **Mobile** | <img src="https://skillicons.dev/icons?i=flutter,dart" alt="Flutter, Dart" height="40" /> |
+| **Ferramentas** | <img src="https://skillicons.dev/icons?i=git,github,docker" alt="Git, GitHub, Docker" height="40" /> |
 
-*Agosto/2025 – Atualmente*
+## Experiência
 
-- Desenvolvimento e manutenção de sistemas web institucionais.
-- Criação de interfaces modernas, responsivas e componentizadas.
-- Desenvolvimento e integração de APIs REST.
-- Implementação de regras de negócio, autenticação e integração com bancos de dados.
-- Desenvolvimento de aplicações mobile utilizando Flutter e Dart.
-- Refatoração e modernização de sistemas existentes, aplicando princípios de Clean Code.
+**Estagiário de Desenvolvimento Full Stack — DTI · Universidade Vila Velha (UVV)**
+<br><sub>Ago/2025 – Dez/2026</sub>
 
----
+- Desenvolvimento e manutenção de sistemas web institucionais com interfaces responsivas e componentizadas.
+- Criação e integração de APIs REST, regras de negócio, autenticação e bancos de dados.
+- Desenvolvimento de aplicações mobile com Flutter e Dart.
+- Refatoração e modernização de sistemas legados aplicando Clean Code.
 
-### 🛠️ Tecnologias e ferramentas
+## Projetos
 
-**Front-end**
-- React, Next.js, Vue.js, Nuxt.js
-- TypeScript, JavaScript
-- Tailwind CSS
+| Projeto | Descrição |
+| :-- | :-- |
+| [**FarmSense**](https://github.com/lorenzosimonassi/FarmSense) | Plataforma de gestão rural que centraliza atividades agrícolas e pecuárias. |
+| [**Portfólio**](https://lorenzodevpearl.vercel.app) | Projetos, experiências e trabalhos desenvolvidos. |
 
-**Back-end**
-- Node.js, Express.js
-- APIs REST
-- Prisma ORM
+## Formação
 
-**Banco de dados**
-- PostgreSQL
-- SQL Server
+**Bacharelado em Ciência da Computação** — Universidade Vila Velha (UVV) · 2023 – 2026
 
-**Mobile**
-- Flutter
-- Dart
+## Idiomas
 
-**Ferramentas**
-- Git, GitHub
-- Docker
-
----
-
-### 🚀 Projetos em destaque
-
-**FarmSense**
-
-Plataforma de gerenciamento rural desenvolvida para integrar atividades agrícolas e pecuárias, centralizando informações e funcionalidades de gestão de fazendas.
-
-[Repositório no GitHub](https://github.com/lorenzosimonassi/FarmSense)
-
-**Portfólio pessoal**
-
-Meu espaço para apresentar projetos, experiências profissionais e trabalhos desenvolvidos.
-
-[Visitar portfólio](https://lorenzodevpearl.vercel.app)
-
----
-
-### 🎓 Formação acadêmica
-
-**Bacharelado em Ciência da Computação**
-
-Universidade Vila Velha (UVV) | 2023 – 2026
-
-TCC aprovado — aguardando colação de grau.
-
----
-
-### 🌎 Idiomas
-
-- Português — Nativo
-- Inglês — Intermediário (leitura técnica)
-- Espanhol — Intermediário
-
----
-
-### 📫 Contato
-
-- **E-mail:** lorenzosimonassimoura@gmail.com
-- **GitHub:** [@lorenzosimonassi](https://github.com/lorenzosimonassi)
-- **Portfólio:** [lorenzodevpearl.vercel.app](https://lorenzodevpearl.vercel.app)
-
----
-
-*Sempre buscando aprender, construir soluções e evoluir como desenvolvedor.*
+Português (nativo) · Inglês (intermediário, leitura técnica) · Espanhol (intermediário)
